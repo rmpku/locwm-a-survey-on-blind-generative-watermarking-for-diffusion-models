@@ -11,31 +11,7 @@ try {
 }
 const previousById = new Map(previousPapers.map((paper) => [paper.id, paper]));
 
-const CORE_KEYS = [
-  "Wen2023", "Fernandez2023", "Yang2024", "Min2024",
-  "yang2024gaussianshadingpp", "fernandez2023undetectable", "sphericalwm2024", "hitn2024",
-  "diffkgw2024", "dgs2024", "ringid2024", "gaussmarker2024", "gshannon2024", "phasewm2024",
-  "cluemark2024", "t2smark2024", "serum2024", "maxsive2024", "metr2024", "seal2024",
-  "slice2024", "swaldm2024", "noiseprints2024", "guidancewm2024", "luminark2024", "optmark2024",
-  "robin2024", "shallowdiffuse2024", "aeon2024", "mddm2024", "fsw2024", "flexiblewm2024",
-  "diffusetrace2024", "rwp2024", "markplugger2024", "lawa2024", "rain2024", "slim2024",
-  "diffmark2024", "tagwm2024", "genptw2024", "latentsinv2024", "affineflow2024", "dvw2024",
-  "tjig2024", "gnm2024", "ppgs2024", "rwmdm2024", "ecckyber2024", "dprw2024", "sfw2024",
-  "satldm2024", "wmadapter2024", "ewlora2024", "aqualora2024", "awmamoe2024", "safesd2024",
-  "wouaf2024", "promark2024", "latentwatermark2024", "stdmlatent2024", "stableguard2024",
-  "diffw2024", "recipe2024", "wdp2024", "liuwdm2024", "wfsdm2024", "gwi2024", "dynamicwm2024",
-  "fedwm2024", "tdmow2024", "conceptwm2024", "dcw2024", "fsemw2024", "supermark2024",
-  "waterflow2024", "vine2024", "wam2024", "zodiac2024",
-  "dtr2024", "sigmark2024", "videoshield2024", "videomark2024", "skeda2024", "lvmark2024",
-  "videosignature2024", "vidstamp2024", "spdmark2024", "videoseal2024", "i2vwm2024",
-  "ldrovis2024", "svs2024", "safesora2024", "ringet2024"
-];
-
-const VIDEO_KEYS = new Set([
-  "dtr2024", "sigmark2024", "videoshield2024", "videomark2024", "skeda2024", "lvmark2024",
-  "videosignature2024", "vidstamp2024", "spdmark2024", "videoseal2024", "i2vwm2024",
-  "ldrovis2024", "svs2024", "safesora2024", "ringet2024"
-]);
+const methods = JSON.parse(readFileSync(new URL("../data/survey-methods.json", import.meta.url), "utf8"));
 
 const OVERRIDES = {
   Wen2023: {
@@ -100,15 +76,6 @@ const OVERRIDES = {
 
 const AFFILIATIONS = JSON.parse(readFileSync(new URL("../data/affiliations.json", import.meta.url), "utf8"));
 
-const LOCUS = new Map([
-  ["Wen2023", "Initial noise"], ["Yang2024", "Initial noise"],
-  ["yang2024gaussianshadingpp", "Initial noise"], ["gshannon2024", "Initial noise"],
-  ["ringid2024", "Initial noise"], ["cluemark2024", "Initial noise"],
-  ["Fernandez2023", "VAE decoder"], ["fsw2024", "Latent"], ["lawa2024", "Latent"],
-  ["diffusetrace2024", "Latent"], ["markplugger2024", "Latent"], ["rain2024", "Latent"],
-  ["optmark2024", "Hybrid"], ["maxsive2024", "Hybrid"]
-]);
-
 function clean(value = "") {
   return value
     .replace(/\\([{}%&_#$])/g, "$1")
@@ -157,14 +124,13 @@ for (const match of source.matchAll(pattern)) {
 }
 
 const byKey = new Map(entries.map((entry) => [entry.key, entry]));
-const missing = CORE_KEYS.filter((key) => !byKey.has(key));
+const missing = methods.filter(({ bibKey }) => !byKey.has(bibKey));
 if (missing.length) {
-  console.error(`Missing BibTeX keys: ${missing.join(", ")}`);
+  throw new Error(`Missing BibTeX keys: ${missing.map(({ bibKey }) => bibKey).join(", ")}`);
 }
 
-const papers = CORE_KEYS
-  .filter((key) => byKey.has(key))
-  .map((key) => {
+const papers = methods
+  .map(({ bibKey: key, method, firstPublicDate, publicationYear, venue, locus, releaseSource }) => {
     const entry = byKey.get(key);
     const title = field(entry.body, "title");
     const authors = parseAuthors(field(entry.body, "author"));
@@ -177,18 +143,20 @@ const papers = CORE_KEYS
       title,
       authors,
       firstAuthor: authors[0] || "",
-      year: Number(field(entry.body, "year")) || null,
-      venue: field(entry.body, "booktitle") || field(entry.body, "journal") || field(entry.body, "howpublished") || "Preprint",
-      paperLink: linkFor(entry),
+      method,
+      year: Number(firstPublicDate.slice(0, 4)),
+      publicationYear,
+      venue,
+      paperLink: linkFor(entry) || releaseSource,
       paperSearchLink: `https://arxiv.org/search/?query=${encodeURIComponent(title)}&searchtype=title&abstracts=show&order=-announced_date_first&size=50`,
       firstInstitution: override.firstInstitution || "Unverified",
       firstCountry: override.firstCountry || "Unverified",
       codeStatus: reviewedCode.codeStatus ?? override.codeStatus ?? "unverified",
       codeLink: reviewedCode.codeLink ?? override.codeLink ?? "",
-      modality: VIDEO_KEYS.has(key) ? "video" : "image",
-      locus: LOCUS.get(key) || "Other",
+      modality: "image",
+      locus,
       inCore: true,
-      source: "survey references.bib",
+      source: "LocWM V4 inclusion ledger and bibliography",
       lastVerified: reviewedCode.codeStatus ? codeReview.reviewedAt : (override.codeStatus || override.firstInstitution ? "2026-08-07" : null),
       scholarCitations: previous.scholarCitations ?? null,
       scholarCitationsUpdatedAt: previous.scholarCitationsUpdatedAt ?? null,

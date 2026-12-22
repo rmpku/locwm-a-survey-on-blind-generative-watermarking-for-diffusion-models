@@ -1,0 +1,740 @@
+[
+  {
+    "bibKey": "recipe2024",
+    "method": "Recipe",
+    "firstPublicDate": "2023-03-17",
+    "publicationYear": 2023,
+    "venue": "arXiv",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/abs/2303.10137v1"
+  },
+  {
+    "bibKey": "Ditria2023HeyMine",
+    "method": "Hey That's Mine",
+    "firstPublicDate": "2023-08-22",
+    "publicationYear": 2023,
+    "venue": "arXiv",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/abs/2308.11123v1"
+  },
+  {
+    "bibKey": "Cui2023DiffusionShield",
+    "method": "DiffusionShield",
+    "firstPublicDate": "2023-06",
+    "publicationYear": 2024,
+    "venue": "SIGKDD Explor.",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/list/cs.CR/2023-06?show=500&skip=0"
+  },
+  {
+    "bibKey": "promark2024",
+    "method": "ProMark",
+    "firstPublicDate": "2024-03-14",
+    "publicationYear": 2024,
+    "venue": "CVPR",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/abs/2403.09914v1"
+  },
+  {
+    "bibKey": "Cui2023FTShield",
+    "method": "FT-Shield",
+    "firstPublicDate": "2023-10-03",
+    "publicationYear": 2024,
+    "venue": "SIGKDD Explor.",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/abs/2310.02401v1"
+  },
+  {
+    "bibKey": "Liu2025CoprGuard",
+    "method": "CoprGuard",
+    "firstPublicDate": "2025-03-14",
+    "publicationYear": 2025,
+    "venue": "CVPR",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/abs/2503.11071v1"
+  },
+  {
+    "bibKey": "FeatMark2026",
+    "method": "FeatMark",
+    "firstPublicDate": "2026-09-25",
+    "publicationYear": 2026,
+    "venue": "arXiv",
+    "locus": "Dataset",
+    "releaseSource": "https://arxiv.org/abs/2609.30980v1"
+  },
+  {
+    "bibKey": "Wen2023",
+    "method": "Tree-Ring",
+    "firstPublicDate": "2023-05-31",
+    "publicationYear": 2023,
+    "venue": "NeurIPS",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2305.20030v1"
+  },
+  {
+    "bibKey": "ringid2024",
+    "method": "RingID",
+    "firstPublicDate": "2024-04-22",
+    "publicationYear": 2024,
+    "venue": "ECCV",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2404.14055v1"
+  },
+  {
+    "bibKey": "Yang2024",
+    "method": "Gaussian Shading",
+    "firstPublicDate": "2024-04-07",
+    "publicationYear": 2024,
+    "venue": "CVPR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2404.04956v1"
+  },
+  {
+    "bibKey": "cluemark2024",
+    "method": "CLUE-Mark",
+    "firstPublicDate": "2024-11-18",
+    "publicationYear": 2024,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2411.11434v1"
+  },
+  {
+    "bibKey": "diffusetrace2024",
+    "method": "DiffuseTrace",
+    "firstPublicDate": "2024-05-04",
+    "publicationYear": 2024,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2405.02696v1"
+  },
+  {
+    "bibKey": "metr2024",
+    "method": "METR",
+    "firstPublicDate": "2024-08-15",
+    "publicationYear": 2024,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2408.08340v1"
+  },
+  {
+    "bibKey": "fsemw2024",
+    "method": "FSemW",
+    "firstPublicDate": "2024-12-03",
+    "publicationYear": 2024,
+    "venue": "ACM Multimedia Asia",
+    "locus": "Latent_zT",
+    "releaseSource": "https://doi.org/10.1145/3696409.3700282"
+  },
+  {
+    "bibKey": "yang2024gaussianshadingpp",
+    "method": "Gaussian Shading++",
+    "firstPublicDate": "2025-04-21",
+    "publicationYear": 2025,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2504.15026v1"
+  },
+  {
+    "bibKey": "t2smark2024",
+    "method": "T2SMark",
+    "firstPublicDate": "2025-10-25",
+    "publicationYear": 2025,
+    "venue": "NeurIPS",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2510.22366v1"
+  },
+  {
+    "bibKey": "fernandez2023undetectable",
+    "method": "PRC",
+    "firstPublicDate": "2024-10-09",
+    "publicationYear": 2025,
+    "venue": "ICLR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2410.07369v1"
+  },
+  {
+    "bibKey": "seal2024",
+    "method": "SEAL",
+    "firstPublicDate": "2025-03-15",
+    "publicationYear": 2025,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2503.12172v1"
+  },
+  {
+    "bibKey": "tagwm2024",
+    "method": "TAG-WM",
+    "firstPublicDate": "2025-06-30",
+    "publicationYear": 2025,
+    "venue": "ICCV",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2506.23484v1"
+  },
+  {
+    "bibKey": "gaussmarker2024",
+    "method": "GaussMarker",
+    "firstPublicDate": "2025-06-13",
+    "publicationYear": 2025,
+    "venue": "ICML",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2506.11444v1"
+  },
+  {
+    "bibKey": "mddm2024",
+    "method": "MDDM",
+    "firstPublicDate": "2025",
+    "publicationYear": 2025,
+    "venue": "ICML",
+    "locus": "Latent_zT",
+    "releaseSource": "https://proceedings.mlr.press/v267/xu25ah.html"
+  },
+  {
+    "bibKey": "swaldm2024",
+    "method": "SWA-LDM",
+    "firstPublicDate": "2025-02-14",
+    "publicationYear": 2025,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2502.10495v1"
+  },
+  {
+    "bibKey": "sfw2024",
+    "method": "SFW / HSTR",
+    "firstPublicDate": "2025-09-09",
+    "publicationYear": 2025,
+    "venue": "ICCV",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2509.07647v1"
+  },
+  {
+    "bibKey": "noiseprints2024",
+    "method": "NoisePrints",
+    "firstPublicDate": "2025-10-15",
+    "publicationYear": 2025,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2510.13793v1"
+  },
+  {
+    "bibKey": "dprw2024",
+    "method": "DPRW",
+    "firstPublicDate": "2025-05-25",
+    "publicationYear": 2025,
+    "venue": "ISCAS",
+    "locus": "Latent_zT",
+    "releaseSource": "https://doi.org/10.1109/ISCAS56072.2025.11043517"
+  },
+  {
+    "bibKey": "hitn2024",
+    "method": "WIND / HitN",
+    "firstPublicDate": "2024-12-05",
+    "publicationYear": 2025,
+    "venue": "ICLR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2412.04653v1"
+  },
+  {
+    "bibKey": "gshannon2024",
+    "method": "Gaussian Shannon",
+    "firstPublicDate": "2026-03-27",
+    "publicationYear": 2026,
+    "venue": "CVPR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2603.26167v1"
+  },
+  {
+    "bibKey": "Zheng2026LAW",
+    "method": "LAW / LAW-M",
+    "firstPublicDate": "2026-07-24",
+    "publicationYear": 2026,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2607.22386v1"
+  },
+  {
+    "bibKey": "dgs2024",
+    "method": "DGS",
+    "firstPublicDate": "2025",
+    "publicationYear": 2026,
+    "venue": "ACCV",
+    "locus": "Latent_zT",
+    "releaseSource": "https://openreview.net/pdf?id=8F9aMllvWm#page=1"
+  },
+  {
+    "bibKey": "latentsinv2024",
+    "method": "Latents-Inv",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "IJCAI",
+    "locus": "Latent_zT",
+    "releaseSource": "https://www.ijcai.org/proceedings/2026/75"
+  },
+  {
+    "bibKey": "serum2024",
+    "method": "SERUM",
+    "firstPublicDate": "2026-03-11",
+    "publicationYear": 2026,
+    "venue": "ICLR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2603.13396v1"
+  },
+  {
+    "bibKey": "sphericalwm2024",
+    "method": "SphericalWM",
+    "firstPublicDate": "2025",
+    "publicationYear": 2026,
+    "venue": "ICLR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://openreview.net/forum?id=2eAGrunxVz"
+  },
+  {
+    "bibKey": "diffkgw2024",
+    "method": "DiffKGW",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "TMLR",
+    "locus": "Latent_zT",
+    "releaseSource": "https://openreview.net/pdf?id=OXi9vcIOgD#page=1"
+  },
+  {
+    "bibKey": "flexiblewm2024",
+    "method": "FlexibleWM",
+    "firstPublicDate": "2025-12-24",
+    "publicationYear": 2026,
+    "venue": "IEEE IoTJ",
+    "locus": "Latent_zT",
+    "releaseSource": "https://doi.org/10.1109/JIOT.2025.3647881"
+  },
+  {
+    "bibKey": "affineflow2024",
+    "method": "AffineFlow",
+    "firstPublicDate": "2026-03-30",
+    "publicationYear": 2026,
+    "venue": "Appl. Intell.",
+    "locus": "Latent_zT",
+    "releaseSource": "https://link.springer.com/article/10.1007/s10489-026-07217-x"
+  },
+  {
+    "bibKey": "ppgs2024",
+    "method": "PPGS",
+    "firstPublicDate": "2025-12-17",
+    "publicationYear": 2026,
+    "venue": "Expert Syst. Appl.",
+    "locus": "Latent_zT",
+    "releaseSource": "https://doi.org/10.1016/j.eswa.2025.130822"
+  },
+  {
+    "bibKey": "gnm2024",
+    "method": "GNM",
+    "firstPublicDate": "2025-11-26",
+    "publicationYear": 2026,
+    "venue": "Neurocomputing",
+    "locus": "Latent_zT",
+    "releaseSource": "https://doi.org/10.1016/j.neucom.2025.132188"
+  },
+  {
+    "bibKey": "rwmdm2024",
+    "method": "RWM-DM",
+    "firstPublicDate": "2025-09-15",
+    "publicationYear": 2026,
+    "venue": "Inf. Sci.",
+    "locus": "Latent_zT",
+    "releaseSource": "https://doi.org/10.1016/j.ins.2025.122686"
+  },
+  {
+    "bibKey": "ecckyber2024",
+    "method": "ECC-Kyber",
+    "firstPublicDate": "2026-01-20",
+    "publicationYear": 2026,
+    "venue": "Front. Phys.",
+    "locus": "Latent_zT",
+    "releaseSource": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1750515/full"
+  },
+  {
+    "bibKey": "slice2024",
+    "method": "SLICE",
+    "firstPublicDate": "2026-03-13",
+    "publicationYear": 2026,
+    "venue": "arXiv",
+    "locus": "Latent_zT",
+    "releaseSource": "https://arxiv.org/abs/2603.12749v1"
+  },
+  {
+    "bibKey": "PDMark2026",
+    "method": "PDMark",
+    "firstPublicDate": "2026-09-08",
+    "publicationYear": 2027,
+    "venue": "Neural Netw.",
+    "locus": "Latent_zT",
+    "releaseSource": "https://pubmed.ncbi.nlm.nih.gov/42732748/"
+  },
+  {
+    "bibKey": "robin2024",
+    "method": "ROBIN",
+    "firstPublicDate": "2024-11-06",
+    "publicationYear": 2024,
+    "venue": "NeurIPS",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://arxiv.org/abs/2411.03862v1"
+  },
+  {
+    "bibKey": "shallowdiffuse2024",
+    "method": "Shallow Diffuse",
+    "firstPublicDate": "2024-10-28",
+    "publicationYear": 2025,
+    "venue": "NeurIPS",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://arxiv.org/abs/2410.21088v1"
+  },
+  {
+    "bibKey": "stdmlatent2024",
+    "method": "STDM-Latent",
+    "firstPublicDate": "2025-07-26",
+    "publicationYear": 2025,
+    "venue": "JISA",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://doi.org/10.1016/j.jisa.2025.104167"
+  },
+  {
+    "bibKey": "guidancewm2024",
+    "method": "GuidanceWM",
+    "firstPublicDate": "2025-09-26",
+    "publicationYear": 2026,
+    "venue": "ICLR",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://arxiv.org/abs/2509.22126v1"
+  },
+  {
+    "bibKey": "aeon2024",
+    "method": "AEON",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "WACV",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://openaccess.thecvf.com/content/WACV2026/papers/Muneer_AEON_Adaptive_Embedding_Optimized_Noise_for_Robust_Watermarking_in_Diffusion_WACV_2026_paper.pdf"
+  },
+  {
+    "bibKey": "luminark2024",
+    "method": "Luminark",
+    "firstPublicDate": "2026-01-03",
+    "publicationYear": 2026,
+    "venue": "arXiv",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://arxiv.org/abs/2601.01085v1"
+  },
+  {
+    "bibKey": "RIMark2026",
+    "method": "RI-Mark",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "Expert Syst. Appl.",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://www.sciencedirect.com/science/article/abs/pii/S0957417426018154"
+  },
+  {
+    "bibKey": "diffmark2024",
+    "method": "DiffMark",
+    "firstPublicDate": "2026-03-19",
+    "publicationYear": 2026,
+    "venue": "arXiv",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://arxiv.org/abs/2603.20304v1"
+  },
+  {
+    "bibKey": "rwp2024",
+    "method": "RWP",
+    "firstPublicDate": "2026-01-20",
+    "publicationYear": 2026,
+    "venue": "Neural Netw.",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://doi.org/10.1016/j.neunet.2026.108626"
+  },
+  {
+    "bibKey": "SALT2026",
+    "method": "SALT",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "JISA",
+    "locus": "Latent_unknown",
+    "releaseSource": "https://www.sciencedirect.com/science/article/pii/S2214212626001791"
+  },
+  {
+    "bibKey": "Luo2026GROW",
+    "method": "GROW",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "CVPR",
+    "locus": "Latent_zmid",
+    "releaseSource": "https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.pdf"
+  },
+  {
+    "bibKey": "latentwatermark2024",
+    "method": "Latent Watermark",
+    "firstPublicDate": "2024-04",
+    "publicationYear": 2025,
+    "venue": "IEEE TMM",
+    "locus": "Latent_z0",
+    "releaseSource": "https://arxiv.org/list/cs.CV/2024-04?show=50&skip=0"
+  },
+  {
+    "bibKey": "markplugger2024",
+    "method": "MarkPlugger",
+    "firstPublicDate": "2024-04-08",
+    "publicationYear": 2025,
+    "venue": "IEEE TMM",
+    "locus": "Latent_z0",
+    "releaseSource": "https://arxiv.org/abs/2404.05607v1"
+  },
+  {
+    "bibKey": "rain2024",
+    "method": "RAIN",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "AAAI",
+    "locus": "Latent_z0",
+    "releaseSource": "https://ojs.aaai.org/index.php/AAAI/article/download/40892/44853"
+  },
+  {
+    "bibKey": "Chang2026MaxMark",
+    "method": "MaxMark",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "CVPR",
+    "locus": "Latent_z0",
+    "releaseSource": "https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.html"
+  },
+  {
+    "bibKey": "safesd2024",
+    "method": "Safe-SD",
+    "firstPublicDate": "2024-07-18",
+    "publicationYear": 2024,
+    "venue": "ACM MM",
+    "locus": "Hybrid",
+    "releaseSource": "https://arxiv.org/abs/2407.13188v1"
+  },
+  {
+    "bibKey": "maxsive2024",
+    "method": "MaXsive",
+    "firstPublicDate": "2025-07-28",
+    "publicationYear": 2025,
+    "venue": "ACM MM",
+    "locus": "Hybrid",
+    "releaseSource": "https://arxiv.org/abs/2507.21195v1"
+  },
+  {
+    "bibKey": "Asnani2025CustomMark",
+    "method": "CustomMark",
+    "firstPublicDate": "2025",
+    "publicationYear": 2025,
+    "venue": "ICCV",
+    "locus": "Hybrid",
+    "releaseSource": "https://openaccess.thecvf.com/content/ICCV2025W/APAI/html/Asnani_CustomMark_Customization_of_Diffusion_Models_for_Proactive_Attribution_ICCVW_2025_paper.html"
+  },
+  {
+    "bibKey": "gwi2024",
+    "method": "GWI",
+    "firstPublicDate": "2025-02-12",
+    "publicationYear": 2025,
+    "venue": "arXiv",
+    "locus": "Hybrid",
+    "releaseSource": "https://arxiv.org/abs/2502.10465v1"
+  },
+  {
+    "bibKey": "dynamicwm2024",
+    "method": "Dynamic WM",
+    "firstPublicDate": "2025-02-13",
+    "publicationYear": 2025,
+    "venue": "CVPR Workshops",
+    "locus": "Hybrid",
+    "releaseSource": "https://arxiv.org/abs/2502.08927v1"
+  },
+  {
+    "bibKey": "optmark2024",
+    "method": "OptMark",
+    "firstPublicDate": "2025-08-29",
+    "publicationYear": 2026,
+    "venue": "AAAI",
+    "locus": "Hybrid",
+    "releaseSource": "https://arxiv.org/abs/2508.21727v1"
+  },
+  {
+    "bibKey": "liuwdm2024",
+    "method": "WDM",
+    "firstPublicDate": "2023-05-21",
+    "publicationYear": 2023,
+    "venue": "arXiv",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2305.12502v1"
+  },
+  {
+    "bibKey": "Liu2023MirrorDiffusion",
+    "method": "Mirror Diffusion",
+    "firstPublicDate": "2023-10-02",
+    "publicationYear": 2023,
+    "venue": "NeurIPS",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2310.01236v1"
+  },
+  {
+    "bibKey": "aqualora2024",
+    "method": "AquaLoRA",
+    "firstPublicDate": "2024-05-18",
+    "publicationYear": 2024,
+    "venue": "ICML",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2405.11135v1"
+  },
+  {
+    "bibKey": "Min2024",
+    "method": "WaDiff",
+    "firstPublicDate": "2024-03-16",
+    "publicationYear": 2024,
+    "venue": "ECCV",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2403.10893v1"
+  },
+  {
+    "bibKey": "conceptwm2024",
+    "method": "ConceptWM",
+    "firstPublicDate": "2024-11-18",
+    "publicationYear": 2024,
+    "venue": "arXiv",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2411.11688v1"
+  },
+  {
+    "bibKey": "Wang2025SleeperMark",
+    "method": "SleeperMark",
+    "firstPublicDate": "2024-12-06",
+    "publicationYear": 2025,
+    "venue": "CVPR",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2412.04852v1"
+  },
+  {
+    "bibKey": "dcw2024",
+    "method": "DCW",
+    "firstPublicDate": "2025",
+    "publicationYear": 2025,
+    "venue": "ICIP",
+    "locus": "Denoiser",
+    "releaseSource": "https://scholars.cityu.edu.hk/en/publications/watermarking-diffusion-models-by-constructing-generative-classifi/"
+  },
+  {
+    "bibKey": "Yao2026Persistent",
+    "method": "Persistent WM",
+    "firstPublicDate": "2026-09-30",
+    "publicationYear": 2026,
+    "venue": "arXiv",
+    "locus": "Denoiser",
+    "releaseSource": "https://arxiv.org/abs/2609.39024v1"
+  },
+  {
+    "bibKey": "Fernandez2023",
+    "method": "Stable Signature",
+    "firstPublicDate": "2023-03-27",
+    "publicationYear": 2023,
+    "venue": "ICCV",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2303.15435v1"
+  },
+  {
+    "bibKey": "fsw2024",
+    "method": "FSW",
+    "firstPublicDate": "2023",
+    "publicationYear": 2023,
+    "venue": "ACM MM",
+    "locus": "VAE",
+    "releaseSource": "https://doi.org/10.1145/3581783.3612448"
+  },
+  {
+    "bibKey": "lawa2024",
+    "method": "LaWa",
+    "firstPublicDate": "2024-08-11",
+    "publicationYear": 2024,
+    "venue": "ECCV",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2408.05868v1"
+  },
+  {
+    "bibKey": "wouaf2024",
+    "method": "WOUAF",
+    "firstPublicDate": "2023-06-07",
+    "publicationYear": 2024,
+    "venue": "CVPR",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2306.04744v1"
+  },
+  {
+    "bibKey": "Fei2025OmniMark",
+    "method": "OmniMark",
+    "firstPublicDate": "2025",
+    "publicationYear": 2025,
+    "venue": "AAAI",
+    "locus": "VAE",
+    "releaseSource": "https://ojs.aaai.org/index.php/AAAI/article/download/33818/35973"
+  },
+  {
+    "bibKey": "wmadapter2024",
+    "method": "WMAdapter",
+    "firstPublicDate": "2024-06-12",
+    "publicationYear": 2025,
+    "venue": "ICML",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2406.08337v1"
+  },
+  {
+    "bibKey": "tjig2024",
+    "method": "T-JIG",
+    "firstPublicDate": "2025",
+    "publicationYear": 2025,
+    "venue": "CoST",
+    "locus": "VAE",
+    "releaseSource": "https://ieeexplore.ieee.org/document/11262828"
+  },
+  {
+    "bibKey": "satldm2024",
+    "method": "SAT-LDM",
+    "firstPublicDate": "2025",
+    "publicationYear": 2025,
+    "venue": "arXiv",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/list/cs.LG/2025-01?show=50&skip=0"
+  },
+  {
+    "bibKey": "stableguard2024",
+    "method": "StableGuard",
+    "firstPublicDate": "2025-09-22",
+    "publicationYear": 2025,
+    "venue": "NeurIPS",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2509.17993v1"
+  },
+  {
+    "bibKey": "ewlora2024",
+    "method": "EW-LoRA",
+    "firstPublicDate": "2024-10-26",
+    "publicationYear": 2026,
+    "venue": "Expert Syst. Appl.",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2410.20202v1"
+  },
+  {
+    "bibKey": "awmamoe2024",
+    "method": "AWMA-MoE",
+    "firstPublicDate": "2026",
+    "publicationYear": 2026,
+    "venue": "WWW",
+    "locus": "VAE",
+    "releaseSource": "https://doi.org/10.1145/3774904.3792903"
+  },
+  {
+    "bibKey": "genptw2024",
+    "method": "GenPTW",
+    "firstPublicDate": "2025-04-28",
+    "publicationYear": 2026,
+    "venue": "AAAI",
+    "locus": "VAE",
+    "releaseSource": "https://arxiv.org/abs/2504.19567v1"
+  }
+]

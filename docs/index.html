@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f7f3" />
-    <meta name="description" content="Figures from the LocWM survey and a searchable index of blind generative watermarking methods for diffusion models." />
+    <meta name="description" content="The LocWM survey framework, experimental findings, and searchable index of 82 blind generative image watermarking methods for diffusion models." />
     <meta property="og:title" content="LocWM: A Survey on Blind Generative Watermarking for Diffusion Models" />
     <title>LocWM: A Survey on Blind Generative Watermarking for Diffusion Models</title>
-    <link rel="stylesheet" href="styles.css?v=locwm-title-wrap" />
+    <link rel="stylesheet" href="styles.css?v=ijcv-v4" />
   </head>
   <body>
     <a class="skip-link" href="#papers">Skip to paper index</a>
@@ -21,6 +21,7 @@
         </a>
         <nav class="nav-links" aria-label="Primary navigation">
           <a href="#figures" data-i18n="navFigures">Survey figures</a>
+          <a href="#findings" data-i18n="navFindings">Findings</a>
           <a href="#papers" data-i18n="navPapers">Papers</a>
           <a href="#stats" data-i18n="navStats">Stats</a>
         </nav>
@@ -33,11 +34,9 @@
     <main>
       <section class="hero page-section" id="map">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span><span data-i18n="surveyStatus">Survey · Under review</span></p>
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span><span data-i18n="surveyStatus">IJCV submission version</span></p>
           <h1 id="surveyTitle" data-i18n="heroTitle"><em>LocWM:</em> A Survey on Blind Generative Watermarking <span class="survey-title-ending">for Diffusion Models</span></h1>
-          <p class="hero-description" data-i18n="heroDescription">
-            LocWM maps where watermarks enter the diffusion pipeline and how those choices shape recovery. Browse figures from the survey and search the literature index for papers and code.
-          </p>
+          <p class="hero-description" data-i18n="heroDescription">LocWM reviews <strong>82 blind generative image watermarking methods</strong> by where they embed the signal and what verification requires.</p>
           <p class="hero-star-note" data-i18n="starNote">If this map helps your research, please <a href="https://github.com/rmpku/generative-watermarking-map" target="_blank" rel="noreferrer">star the project</a> and support our papers</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#papers" data-i18n="explorePapers">Explore papers</a>
@@ -48,63 +47,83 @@
 
       <section class="figures-section page-section section-block" id="figures" aria-labelledby="figuresTitle">
         <div class="section-heading">
-          <h2 id="figuresTitle" data-i18n="figuresTitle">Survey figures</h2>
+          <h2 id="figuresTitle" data-i18n="figuresTitle">Survey framework</h2>
         </div>
         <div class="figure-grid">
           <figure class="survey-figure survey-figure-featured">
-            <a class="figure-link" href="assets/locwm/embedding-taxonomy.webp" target="_blank" rel="noopener">
-              <img src="assets/locwm/embedding-taxonomy.webp" width="3592" height="928" decoding="async" alt="Tree of watermark embedding loci with four primary families and a hybrid branch." data-i18n-alt="taxonomyAlt" />
+            <a class="figure-link" href="assets/locwm-v4/embedding-taxonomy.webp" target="_blank" rel="noopener">
+              <img src="assets/locwm-v4/embedding-taxonomy.webp" width="2562" height="860" decoding="async" alt="Four embedding families with initial, intermediate and final latent stages and links to six hybrids." data-i18n-alt="taxonomyAlt" />
               <span data-i18n="openFigure">Open full-size figure</span>
             </a>
             <figcaption>
-              <h3 data-i18n="taxonomyTitle">Where watermarks are embedded</h3>
-              <p data-i18n="taxonomyCaption">Four families target <strong>training data, latent states, the denoiser, and the VAE decoder</strong>.</p>
+              <h3 data-i18n="taxonomyTitle">Four embedding families and six hybrids</h3>
+              <p data-i18n="taxonomyCaption"><strong>49 of 82 methods</strong> write at a single latent position. Six hybrids combine multiple positions.</p>
             </figcaption>
           </figure>
 
           <figure class="survey-figure">
-            <a class="figure-link" href="assets/locwm/generation-pipeline.webp" target="_blank" rel="noopener">
-              <img src="assets/locwm/generation-pipeline.webp" width="3288" height="968" loading="lazy" decoding="async" alt="Diffusion pipeline with representative watermarking methods marked at the stages they modify." data-i18n-alt="pipelineAlt" />
+            <a class="figure-link" href="assets/locwm-v4/generation-pipeline.webp" target="_blank" rel="noopener">
+              <img src="assets/locwm-v4/generation-pipeline.webp" width="2607" height="738" loading="lazy" decoding="async" alt="Training, sampling and decoding interfaces in a diffusion model and the separate post-hoc path." data-i18n-alt="pipelineAlt" />
               <span data-i18n="openFigure">Open full-size figure</span>
             </a>
             <figcaption>
-              <h3 data-i18n="pipelineTitle">From training data to rendered image</h3>
-              <p data-i18n="pipelineCaption">Watermarks can be added <strong>during generation</strong> or <strong>after rendering</strong>.</p>
+              <h3 data-i18n="pipelineTitle">Where the watermark enters the pipeline</h3>
+              <p data-i18n="pipelineCaption">Follow the signal from <strong>training or sampling</strong> to the rendered image, alongside post-hoc embedding.</p>
             </figcaption>
           </figure>
 
           <figure class="survey-figure">
-            <a class="figure-link" href="assets/locwm/watermarking-timeline.webp" target="_blank" rel="noopener">
-              <img src="assets/locwm/watermarking-timeline.webp" width="2708" height="1216" loading="lazy" decoding="async" alt="Timeline from 2017 to 2026 with color-coded milestones for conventional learned methods, generative methods, and surveys." data-i18n-alt="timelineAlt" />
+            <a class="figure-link" href="assets/locwm-v4/watermarking-timeline.webp" target="_blank" rel="noopener">
+              <img src="assets/locwm-v4/watermarking-timeline.webp" width="2972" height="1281" loading="lazy" decoding="async" alt="Watermarking milestones and core method counts by embedding position and first public release year." data-i18n-alt="timelineAlt" />
               <span data-i18n="openFigure">Open full-size figure</span>
             </a>
             <figcaption>
-              <h3 data-i18n="timelineTitle">Watermarking milestones, 2017–2026</h3>
-              <p data-i18n="timelineCaption">Selected milestones from <strong>learned image watermarking</strong> to <strong>generative watermarking</strong>.</p>
+              <h3 data-i18n="timelineTitle">From early milestones to diffusion methods</h3>
+              <p data-i18n="timelineCaption">Core methods are grouped by <strong>first public release</strong> through October 2026.</p>
             </figcaption>
           </figure>
 
           <figure class="survey-figure survey-figure-wide">
-            <a class="figure-link" href="assets/locwm/capacity-and-diversity.webp" target="_blank" rel="noopener">
-              <img src="assets/locwm/capacity-and-diversity.webp" width="2022" height="690" loading="lazy" decoding="async" alt="Three plots track recovery under noise, perceptual diversity, and semantic diversity as payload increases." data-i18n-alt="experimentAlt" />
+            <a class="figure-link" href="assets/locwm-v4/capacity-and-diversity.webp" target="_blank" rel="noopener">
+              <img src="assets/locwm-v4/capacity-and-diversity.webp" width="1887" height="640" loading="lazy" decoding="async" alt="Three plots track recovery under noise, perceptual diversity, and semantic diversity as payload increases." data-i18n-alt="experimentAlt" />
               <span data-i18n="openFigure">Open full-size figure</span>
             </a>
             <figcaption>
               <h3 data-i18n="experimentTitle">Payload, recovery, and image diversity</h3>
-              <p data-i18n="experimentCaption">Across payload sizes, compare <strong>bit recovery under noise</strong> and <strong>within-prompt diversity at fixed watermark identity</strong>.</p>
+              <p data-i18n="experimentCaption">On SD2.1-base, the payload sweep tracks <strong>bit recovery under noise</strong> and <strong>within-prompt diversity at fixed identity</strong>.</p>
             </figcaption>
           </figure>
         </div>
 
       </section>
 
+      <section class="page-section section-block findings-section" id="findings" aria-labelledby="findingsTitle">
+        <div class="section-heading">
+          <h2 id="findingsTitle" data-i18n="findingsTitle">What the experiments found</h2>
+        </div>
+        <div class="findings-grid">
+          <article>
+            <h3 data-i18n="geometryTitle">Cropping and reconstruction</h3>
+            <p data-i18n="geometryFinding"><strong>Method rankings can reverse</strong> between cropping and VAE reconstruction.</p>
+          </article>
+          <article>
+            <h3 data-i18n="diversityTitle">Diversity under a fixed identity</h3>
+            <p data-i18n="diversityFinding">Initial-noise methods differ in how much <strong>within-prompt diversity</strong> they retain.</p>
+          </article>
+          <article>
+            <h3 data-i18n="verificationTitle">Detection and extraction cost</h3>
+            <p data-i18n="verificationFinding">Report <strong>detection errors and extraction work</strong> together. Inversion and learned extractors have different requirements.</p>
+          </article>
+        </div>
+      </section>
+
       <section class="overview-section page-section section-block" id="stats" aria-label="Overview statistics">
-        <div class="overview-head"><span>01 / SIGNALS</span><span data-i18n="statsCaption">Automatically generated from the paper index.</span></div>
+        <div class="overview-head"><span data-i18n="statsCaption">Core methods verified through October 2026.</span></div>
         <div class="overview-grid">
           <article class="metric-card metric-primary">
-            <span class="metric-label" data-i18n="metricPapers">Papers indexed</span>
+            <span class="metric-label" data-i18n="metricPapers">Core methods</span>
             <strong id="metricPapers">--</strong>
-            <small data-i18n="metricPapersNote">core method papers</small>
+            <small data-i18n="metricPapersNote">blind generative image watermarking</small>
           </article>
           <article class="metric-card">
             <span class="metric-label" data-i18n="metricCode">Public code</span>
@@ -117,7 +136,7 @@
             <small data-i18n="metricRatioNote">official + third-party + source unspecified</small>
           </article>
           <article class="chart-card compact-year-card">
-            <div class="chart-header"><h3 data-i18n="yearChartTitle">Papers by year</h3><span class="chart-unit">COUNT</span></div>
+            <div class="chart-header"><h3 data-i18n="yearChartTitle">Methods by release year</h3><span class="chart-unit">COUNT</span></div>
             <div class="bar-chart" id="yearChart"></div>
           </article>
           <article class="chart-card compact-venue-card">
@@ -130,10 +149,11 @@
       <section class="page-section section-block" id="papers">
         <div class="section-heading">
           <div>
-            <p class="section-index">02 / INDEX</p>
             <h2 data-i18n="papersTitle">Paper index</h2>
           </div>
         </div>
+
+        <p class="index-intro" data-i18n="papersIntro">The index follows the survey’s 82-method inclusion ledger. The year filter uses first public release.</p>
 
         <div class="filter-shell">
           <label class="search-field">
@@ -141,10 +161,9 @@
             <span class="search-icon">⌕</span>
             <input id="searchInput" type="search" placeholder="Search title, author, venue..." autocomplete="off" />
           </label>
-          <label class="select-field"><span data-i18n="yearLabel">Year</span><select id="yearFilter"><option value="all">All years</option></select></label>
+          <label class="select-field"><span data-i18n="yearLabel">First release</span><select id="yearFilter"><option value="all">All release years</option></select></label>
           <label class="select-field"><span data-i18n="codeLabel">Code</span><select id="codeFilter"><option value="all">All statuses</option></select></label>
           <label class="select-field"><span data-i18n="locusLabel">Watermark locus</span><select id="locusFilter"><option value="all">All watermark loci</option></select></label>
-          <label class="select-field"><span data-i18n="modalityLabel">Media</span><select id="modalityFilter"><option value="all">Image + video</option></select></label>
         </div>
 
         <div class="table-meta">
@@ -156,7 +175,7 @@
           <table class="paper-table">
             <thead>
               <tr>
-                <th data-i18n="thYear">Year</th>
+                <th data-i18n="thYear">First release</th>
                 <th data-i18n="thPaper">Paper / authors</th>
                 <th data-i18n="thVenue">Venue</th>
                 <th data-i18n="thInstitution">First institution</th>
@@ -181,6 +200,6 @@
       <div><span data-i18n="footerText">Built as a living research index</span> <span class="footer-cursor">█</span></div>
     </footer>
 
-    <script src="script.js?v=locwm-title-wrap" defer></script>
+    <script src="script.js?v=ijcv-v4" defer></script>
   </body>
 </html>
